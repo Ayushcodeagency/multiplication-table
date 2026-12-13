@@ -1,0 +1,14 @@
+#include<stdio.h>
+void main()
+{
+    int i,n;
+    int a[10];
+    printf("enter a no:");
+    scanf("%d",&n);
+    for(i=1;i<=10;i++)
+       {
+           a[i]=n*i;
+           printf("%d \n",a[i]);
+       }
+       getchar();
+}
